@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FarmFresh - Fresh From Farm to You</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #fdfdfd;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    
+     .land{
+          background-image: url(./img/glenn-carstens-peters-piNf3C4TViA-unsplash.jpg);
+          background-size: cover;
+          background-position: center;
+          background-blend-mode: darken;
+          background-color: rgba(0, 0, 0, 0.5);
+          color: white;
+          text-align: center;
+          height: 100vh;
+     }
+    .land h1 {
+      font-size: 3rem;
+      margin-top: 9rem;
+    }
+    .land p {
+      font-size: 1.4rem;
+      /* margin-bottom: 2rem; */
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.15rem;
+    }
+    .btn.primary {
+      background: #ffeb3b;
+      color: #1b5e20;
+    }
+    .btn.primary:hover {
+      background: none;
+      border: 2px solid #ffeb3b;
+      color: #ffeb3b;
+    }
+
+    /* Sections */
+    section {
+      padding: 6rem 0;
+    }
+    h2 {
+      text-align: center;
+      color: #1b5e20;
+      margin-bottom: 2.5rem;
+      font-size: 2.6rem;
+    }
+
+    /* Features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .feature-card {
+      background: white;
+      padding: 2.5rem 1.8rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .icon {
+      font-size: 4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    /* About */
+    .about-content {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .about-content p {
+      margin-bottom: 1.5rem;
+      font-size: 1.15rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3rem;
+      margin-top: 3rem;
+    }
+    .contact-item {
+      text-align: center;
+      background: white;
+      padding: 2.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    }
+    .contact-item h3 {
+      color: #2e7d32;
+      margin-bottom: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #1b5e20;
+      color: white;
+      text-align: center;
+      padding: 3rem 0;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.6rem; }
+      .hero { padding: 7rem 1.5rem; }
+      h2 { font-size: 2.2rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="./navbar.css">
+  <link rel="stylesheet" href="./responsive.css">
+  <script defer src="./navbar.js"></script>
+</head>
+<body>
+     <div class="land">
+     <nav class="navbar">
+          <div class="logo">Farm<span>Fresh</span></div>
+          <button class="hamburger" id="hamburger">
+               <span></span>
+               <span></span>
+               <span></span>
+          </button>
+          <ul class="nav-links" id="nav-links">
+               <li><a href="#home" class="active">Home</a></li>
+               <li><a href="#about">About</a></li>
+               <li><a href="#contact">Contact</a></li>
+               <li><a href="./product/product.html">Product</a></li>
+               <li><a href="./cart/cart.html" > 🛒Cart</a></li>
+               <li><a href="./login/LogIn.html" class="cart-btn">Login</a></li>
+          </ul>
+      </nav>
+       <div class="hero-content">
+          <h1>Fresh Farm Products<br>Direct from Local Farmers</h1>
+          <p>Support local farmers • Better prices • Fresher products</p>
+          <a href="./product.html" class="btn primary">Shop Fresh Produce Now</a>
+        </div>
+     </div>
+   
+  <section class="features">
+    <div class="container">
+      <h2>Why Buy From FarmFresh?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon">🌽</div>
+          <h3>Direct from Farm</h3>
+          <p>No middlemen means better prices for you and fairer pay for farmers</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🚚</div>
+          <h3>Fast Local Delivery</h3>
+          <p>Same day or next day delivery in most areas</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">✅</div>
+          <h3>Quality Guaranteed</h3>
+          <p>Farmers take pride in every harvest</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" style="background: #f8f9fa;">
+    <div class="container">
+      <h2>About FarmFresh</h2>
+      <div class="about-content">
+        <p>FarmFresh is a platform that connects farmers directly with everyday consumers across Nigeria.</p>
+        <p>Our mission is simple: make fresh, healthy, and affordable farm produce accessible to everyone while also ensuring farmers get fair prices and respect for their hard work.</p>
+        <p>We believe in transparency and also supporting local agriculture.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <h3>📞 Call or WhatsApp</h3>
+          <p>+2349065790362</p>
+          <p>Monday – Saturday: 8am – 6pm</p>
+        </div>
+        <div class="contact-item">
+          <h3>📧 Email Us</h3>
+          <a href="mailto:fasasteven@gamail.com">support@farmfresh.ng</a>
+          <!-- <p>support@farmfresh.ng</p> -->
+        </div>
+        <div class="contact-item">
+          <h3>📍 Our Location</h3>
+          <p>Lagos, Nigeria</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>©@ 2026 FarmFresh - Connecting Farmers & Buyers</p>
+    </div>
+  </footer>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-wrapper {
+  width: 900px;
+  height: 520px;
+  display: flex;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+}
+.image-side {
+  width: 50%;
+  background: url("../login/logi.jfif") center/cover no-repeat;
+}
+.form-side {
+  width: 50%;
+  padding: 50px;
+}
+.logo {
+  color: #4caf50;
+  margin-bottom: 30px;
+}
+.form-side h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.form-side input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-side button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.links {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #4caf50;
+}
+
+.links span {
+  margin: 0 10px;
+}
+
+
+@media (max-width: 768px) {
+
+  body {
+
+    background: url("../login/logi.jfif") center/cover no-repeat;
+  }
+  .login-wrapper {
+    width: 90%;
+    height: auto;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    border-radius: 22px;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+  }
+  .image-side {
+    display: none;
+  }
+  .form-side {
+    width: 100%;
+    padding: 35px 25px;
+    text-align: center;
+    color: white;
+  }
+  .logo {
+    color: white;
+  }
+  .subtitle {
+    color: rgba(255,255,255,0.85);
+  }
+  .form-side input {
+    background: transparent;
+    border-radius: 30px;
+    border: 1px solid rgba(255,255,255,0.6);
+    color: white;
+  }
+  .form-side input::placeholder {
+    color: #eee;
+  }
+  .form-side button {
+    border-radius: 30px;
+    background: #33b86b;
+  }
+  .links a,
+  .links span {
+    color: white;
+  }
+}

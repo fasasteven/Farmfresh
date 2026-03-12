@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Checkout</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./payment.css">
+  <link rel="stylesheet" href="../navbar.css">
+  <link rel="stylesheet" href="../responsive.css">
+  <script defer src="../navbar.js"></script>
+  <script defer src="./payment.js"></script>
+</head>
+<style>
+  .navbar{
+      background-color: #2e7d32;
+  }
+  @media (max-width: 768px){
+  .nav-links a{
+    color : black;
+  }
+}
+</style>
+<body>
+  <nav class="navbar">
+          <div class="logo">Farm<span>Fresh</span></div>
+          <button class="hamburger" id="hamburger">
+               <span></span>
+               <span></span>
+               <span></span>
+          </button>
+          <ul class="nav-links" id="nav-links">
+               <li><a href="../index.html" class="active">Home</a></li>
+               <li><a href="../index.html">About</a></li>
+               <li><a href="../index.html">Contact</a></li>
+               <li><a href="../product/product.html">Product</a></li>
+               <li><a href="../cart/cart.html" > 🛒Cart</a></li>
+               <li><a href="../login/LogIn.html" class="cart-btn">Login</a></li>
+          </ul>
+      </nav>
+  <div class="checkout">
+    <div class="steps">
+      <span class="active">Customer Details</span>
+      <span class="active">Payment Method</span>
+      <span>Confirmation</span>
+    </div>
+
+    <!-- PAYMENT METHOD -->
+    <div class="payment-methods">
+      <input type="radio" name="payment" id="card" checked>
+      <label for="card">💳 Card</label>
+
+      <input type="radio" name="payment" id="paypal">
+      <label for="paypal">🅿️ PayPal</label>
+
+      <input type="radio" name="payment" id="cod">
+      <label for="cod">🚚 Cash on Delivery</label>
+    </div>
+
+    <!-- CARD DETAILS -->
+    <form id="paymentForm">
+      <div class="form-group">
+        <input type="text" id="cardNumber" placeholder="Card Number" required>
+        <input type="text" id="cardName" placeholder="Cardholder Name" required>
+      </div>
+
+      <div class="form-group">
+        <select id="month" required>
+          <option value="">Month</option>
+          <option>01</option><option>02</option><option>03</option>
+          <option>04</option><option>05</option><option>06</option>
+          <option>07</option><option>08</option><option>09</option>
+          <option>10</option><option>11</option><option>12</option>
+        </select>
+
+        <select id="year" required>
+          <option value="">Year</option>
+          <option>2026</option>
+          <option>2027</option>
+          <option>2028</option>
+        </select>
+
+        <input type="text" id="cvv" placeholder="CVV" required>
+      </div>
+
+      <!-- SUMMARY -->
+      <div class="summary">
+        <div>
+          <span>Subtotal</span>
+          <span id="subtotal">₦0</span>
+        </div>
+        <div>
+          <span>Delivery</span>
+          <span>₦5,000</span>
+        </div>
+        <div class="total">
+          <span>Total Amount</span>
+          <span id="total">₦0</span>
+        </div>
+      </div>
+      <button type="submit">CONFIRM PAYMENT</button>
+    </form>
+
+  </div>
+</body>
+</html>

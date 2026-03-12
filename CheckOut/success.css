@@ -1,0 +1,81 @@
+ * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #eaf7f6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .success-card {
+      background: #fff;
+      max-width: 520px;
+      width: 100%;
+      padding: 50px 40px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+    }
+
+    .icon {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 25px;
+      background: #e9fff8;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    p {
+      font-size: 15px;
+      color: #777;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: 2px solid #2ee6b8;
+      background: transparent;
+      color: #2ee6b8;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #2ee6b8;
+      color: #fff;
+    }
+
+    @media (max-width: 500px) {
+      .success-card {
+        padding: 40px 25px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }

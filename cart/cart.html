@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="./cart.css">
+  <link rel="stylesheet" href="../payment.css">
+  <link rel="stylesheet" href="../navbar.css">
+  <link rel="stylesheet" href="../responsive.css">
+  <script defer src="../navbar.js"></script>
+  <script defer src="../product/product.js"></script>
+</head>
+<style>
+  .navbar{
+      background-color: #2e7d32;
+  }
+  
+@media (max-width: 768px){
+  .nav-links a{
+    color : black;
+  }
+}
+
+</style>
+<body>
+  <nav class="navbar">
+          <div class="logo">Farm<span>Fresh</span></div>
+          <button class="hamburger" id="hamburger">
+               <span></span>
+               <span></span>
+               <span></span>
+          </button>
+          <ul class="nav-links" id="nav-links">
+               <li><a href="#home" class="active">Home</a></li>
+               <li><a href="#about">About</a></li>
+               <li><a href="#contact">Contact</a></li>
+               <li><a href="./product/product.html">Product</a></li>
+               <li><a href="../cart/cart.html" > 🛒Cart</a></li>
+               <li><a href="./login/LogIn.html" class="cart-btn">Login</a></li>
+          </ul>
+      </nav>
+  <section>
+    <div class="cartwrapper">
+      <h1>🛒 Your Cart (0)</h1>
+      <div id="cartItems"></div>
+      <div class="cart-summary">
+        <h3>Total: <span id="cartTotal">₦0</span></h3>
+        <button onclick="goTOPayment()" class="checkout-btn" id="checkoutBtn">Checkout</button>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // disable checkout if not logged in
+    const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+    const checkoutBtn = document.getElementById('checkoutBtn');
+    if (!currentUser && checkoutBtn) {
+      checkoutBtn.textContent = 'Login to Checkout';
+      checkoutBtn.onclick = () => {
+        window.location.href = '../login/LogIn.html';
+      };
+    }
+    // update login link text
+    const loginLink = document.querySelector('nav .cart-btn');
+    if (loginLink) {
+      if (currentUser) {
+        loginLink.textContent = 'Logout';
+        loginLink.href = '#';
+        loginLink.addEventListener('click', () => {
+          localStorage.removeItem('currentUser');
+          window.location.reload();
+        });
+      }
+    }
+  </script>
+</body>
+</html>

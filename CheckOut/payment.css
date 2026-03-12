@@ -1,0 +1,170 @@
+     * {
+     box-sizing: border-box;
+     font-family: "Segoe UI", sans-serif;
+     }
+     body {
+     background: #eef5f4;
+     padding: 40px;
+     }
+     .checkout {
+     max-width: 900px;
+     background: #fff;
+     margin: auto;
+     padding: 30px;
+     border-radius: 10px;
+     box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+     }
+
+     .steps {
+     display: flex;
+     justify-content: center;
+     gap: 40px;
+     margin-bottom: 30px;
+     font-size: 14px;
+     color: #aaa;
+     }
+
+     .steps span.active {
+     color: #2ee6b8;
+     font-weight: bold;
+     }
+
+     .payment-methods {
+     display: flex;
+     gap: 15px;
+     margin-bottom: 25px;
+     }
+
+     .payment-methods label {
+     flex: 1;
+     border: 1px solid #ddd;
+     padding: 15px;
+     text-align: center;
+     cursor: pointer;
+     border-radius: 6px;
+     }
+
+     .payment-methods input {
+     display: none;
+     }
+
+     .payment-methods input:checked + label {
+     border-color: #2ee6b8;
+     background: #ecfffa;
+     }
+
+     .form-group {
+     display: flex;
+     gap: 15px;
+     margin-bottom: 15px;
+     }
+
+     .form-group input,
+     select {
+     width: 100%;
+     padding: 12px;
+     border: 1px solid #ddd;
+     border-radius: 5px;
+     }
+
+     .summary {
+     margin-top: 25px;
+     border-top: 1px solid #eee;
+     padding-top: 15px;
+     }
+
+     .summary div {
+     display: flex;
+     justify-content: space-between;
+     margin-bottom: 8px;
+     font-size: 14px;
+     }
+
+     .summary .total {
+     font-weight: bold;
+     font-size: 16px;
+     }
+
+     button {
+     width: 100%;
+     padding: 15px;
+     background: #2ee6b8;
+     border: none;
+     color: #fff;
+     font-size: 16px;
+     border-radius: 6px;
+     cursor: pointer;
+     margin-top: 20px;
+     }
+
+     button:hover {
+     background: #27caa2;
+     }
+     /* =========================
+     RESPONSIVE STYLES
+     ========================= */
+
+     /* Tablets */
+     @media (max-width: 900px) {
+     body {
+     padding: 20px;
+     }
+
+     .checkout {
+     padding: 25px;
+     }
+
+     .payment-methods {
+     flex-wrap: wrap;
+     }
+
+     .payment-methods label {
+     flex: 1 1 45%;
+     }
+     }
+
+     /* Mobile */
+     @media (max-width: 600px) {
+     .steps {
+     flex-direction: column;
+     gap: 10px;
+     text-align: center;
+     }
+
+     .payment-methods {
+     flex-direction: column;
+     }
+
+     .payment-methods label {
+     width: 100%;
+     }
+
+     .form-group {
+     flex-direction: column;
+     }
+
+     .form-group input,
+     .form-group select {
+     width: 100%;
+     }
+
+     button {
+     font-size: 15px;
+     padding: 14px;
+     }
+     }
+
+     /* Small phones */
+     @media (max-width: 400px) {
+     .checkout {
+     padding: 20px;
+     }
+
+     .summary div {
+     font-size: 13px;
+     }
+
+     .summary .total {
+     font-size: 15px;
+     }
+     }

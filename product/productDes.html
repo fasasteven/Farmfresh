@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Detail</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./prodes.css">
+  <link rel="stylesheet" href="../navbar.css">
+  <link rel="stylesheet" href="../responsive.css">
+  <script defer src="../navbar.js"></script>
+  <script src="./prodes.js"></script>
+</head>
+<style>
+  .navbar{
+      background-color: #2e7d32;
+  }
+</style>
+<body>
+     <nav class="navbar">
+          <div class="logo">Farm<span>Fresh</span></div>
+          <button class="hamburger" id="hamburger">
+               <span></span>
+               <span></span>
+               <span></span>
+          </button>
+          <ul class="nav-links" id="nav-links">
+               <li><a href="../index.html">Home</a></li>
+               <li><a href="../index.html">About</a></li>
+               <li><a href="../index.html">Contact</a></li>
+               <li><a href="./product.html">Product</a></li>
+               <li><a href="../cart/cart.html" > 🛒Cart</a></li>
+               <li><a href="../login/LogIn.html" class="cart-btn">Login</a></li>
+          </ul>
+      </nav>
+
+<div class="container">
+  <div class="images">
+    <img id="mainImg">
+    <div class="thumbs">
+      <img id="thumb1">
+      <img id="thumb2">
+    </div>
+  </div>
+
+  <div>
+    <h1 id="name"></h1>
+    <div class="price" id="price"></div>
+    <div class="description" id="desc"></div>
+    <div class="details" id="details"></div>
+
+    <button id="cartBtn" onclick="addToCart()">ADD TO CART</button>
+  </div>
+</div>
+</body>
+</html>
